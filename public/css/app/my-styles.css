@@ -1,0 +1,133 @@
+/* @import url('../fonts/style.css'); */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@font-face {
+    font-family: IRANSans_bold;
+    font-style: normal;
+    font-weight: bold;
+    src: url('../fonts/iransans/eot/IRANSansWeb(FaNum)_Bold.eot');
+    src: url('../fonts/iransans/eot/IRANSansWeb(FaNum)_Bold.eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+         url('../fonts/iransans/woff2/IRANSansWeb(FaNum)_Bold.woff2') format('woff2'),  /* Chrome36+, Opera24+*/
+         url('../fonts/iransans/woff/IRANSansWeb(FaNum)_Bold.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+         url('../fonts/iransans/ttf/IRANSansWeb(FaNum)_Bold.ttf') format('truetype');
+}
+@font-face {
+    font-family: IRANSans_m;
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/iransans/eot/IRANSansWeb(FaNum)_Medium.eot');
+    src: url('../fonts/iransans/eot/IRANSansWeb(FaNum)_Medium?#iefix') format('embedded-opentype'),  /* IE6-8 */
+         url('../fonts/iransans/woff2/IRANSansWeb(FaNum)_Medium.woff2') format('woff2'),  /* Chrome36+, Opera24+*/
+         url('../fonts/iransans/woff/IRANSansWeb(FaNum)_Medium.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+         url('../fonts/iransans/ttf/IRANSansWeb(FaNum)_Medium.ttf') format('truetype');
+}
+@font-face {
+    font-family: IRANSans_light;
+    font-style: normal;
+    font-weight: 300;
+    src: url('../fonts/iransans/eot/IRANSansWeb(FaNum)_Light.eot');
+    src: url('../fonts/iransans/eot/IRANSansWeb(FaNum)_Light?#iefix') format('embedded-opentype'),  /* IE6-8 */
+         url('../fonts/iransans/woff2/IRANSansWeb(FaNum)_Light.woff2') format('woff2'),  /* Chrome36+, Opera24+*/
+         url('../fonts/iransans/woff/IRANSansWeb(FaNum)_Light.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+         url('../fonts/iransans/ttf/IRANSansWeb(FaNum)_Light.ttf') format('truetype');
+}
+@font-face {
+    font-family: IRANSans_ultra;
+    font-style: normal;
+    font-weight: 200;
+    src: url('../fonts/iransans/eot/IRANSansWeb(FaNum)_UltraLight.eot');
+    src: url('../fonts/iransans/eot/IRANSansWeb(FaNum)_UltraLight.eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+         url('../fonts/iransans/woff2/IRANSansWeb(FaNum)_UltraLight.woff2') format('woff2'),  /* Chrome36+, Opera24+*/
+         url('../fonts/iransans/woff/IRANSansWeb(FaNum)_UltraLight.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+         url('../fonts/iransans/ttf/IRANSansWeb(FaNum)_UltraLight.ttf') format('truetype');
+}
+@font-face {
+    font-family: IRANSans_black;
+    font-style: normal;
+    font-weight: 200;
+    src: url('../fonts/iransans/eot/IRANSansWeb(FaNum)_Black.eot');
+    src: url('../fonts/iransans/eot/IRANSansWeb(FaNum)_Black.eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+         url('../fonts/iransans/woff2/IRANSansWeb(FaNum)_Black.woff2') format('woff2'),  /* Chrome36+, Opera24+*/
+         url('../fonts/iransans/woff/IRANSansWeb(FaNum)_Black.woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+         url('../fonts/iransans/ttf/IRANSansWeb(FaNum)_Black.ttf') format('truetype');
+}
+@font-face {
+    font-family: IRANSans;
+    font-style: normal;
+    font-weight: normal;
+    src: url('/fonts/iransans/eot/IRANSansWeb(FaNum).eot');
+    src: url('/fonts/iransans/eot/IRANSansWeb(FaNum).eot?#iefix') format('embedded-opentype'),  /* IE6-8 */
+         url('/fonts/iransans/woff2/IRANSansWeb(FaNum).woff2') format('woff2'),  /* Chrome36+, Opera24+*/
+         url('/fonts/iransans/woff/IRANSansWeb(FaNum).woff') format('woff'),  /* FF3.6+, IE9, Chrome6+, Saf5.1+*/
+         url('/fonts/iransans/ttf/IRANSansWeb(FaNum).ttf') format('truetype');
+}
+
+
+
+* {
+    font-family: IRANSans;
+    /*font-size: 1.02rem;*/
+}
+
+.fi-sc-wizard-header-step-icon-ctn {
+    height: 30px;
+    width: 30px;
+    padding: 5px;
+  }
+/* .table-row-full {
+    
+    color: #990000; 
+}
+.table-row-normal {
+    background-color: #ffffff; 
+    color: #000000;
+}
+.timer-button {
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: #666;
+}
+.timer-button.disabled {
+    background-color: #e0e0e0;
+    cursor: not-allowed;
+    color: #999;
+}
+#logintab .fi-fo-wizard-header{
+    display: none !important;
+}
+.open-locker{
+    width: 80px;
+    height: 140px;
+}
+.closed-locker{
+    width: 80px;
+    height: 140px;
+}
+.locker-number{
+    font-size: 25px;
+    font-weight: bold;
+}
+.locker-status{
+    display: flex;
+    justify-content: flex-end;
+}
+.fil_btn{
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+    background-color: #d97706;
+    font-weight: 600;
+    color: #ffffff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+#edit_action{
+    margin-top: 5px;
+} */
