@@ -1,0 +1,70 @@
+{
+    "name": "ariaieboy/filament-jalali",
+    "description": "Add Jalali/Shamsi support for FilamentPHP",
+    "keywords": [
+        "ariaieboy",
+        "laravel",
+        "filament-jalali-datetimepicker",
+        "filament-jalali-support",
+        "filament-shamsi-calendar",
+        "filament-shamsi-support"
+    ],
+    "homepage": "https://github.com/ariaieboy/filament-jalali",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "ariaieboy",
+            "email": "ariaieboy.ir@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "~8.2.0|~8.3|~8.4",
+        "spatie/laravel-package-tools": "^1.13.5",
+        "filament/filament": "^4",
+        "ariaieboy/jalali": "^1.0.1"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.11",
+        "nunomaduro/collision": "^8",
+        "larastan/larastan": "^3",
+        "orchestra/testbench": "^10",
+        "pestphp/pest": "^3",
+        "pestphp/pest-plugin-laravel": "^3",
+        "phpstan/extension-installer": "^1.1",
+        "phpstan/phpstan-deprecation-rules": "^2",
+        "phpstan/phpstan-phpunit": "^2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ariaieboy\\FilamentJalali\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ariaieboy\\FilamentJalali\\Tests\\": "tests"
+        }
+    },
+    "scripts": {
+        "analyse": "vendor/bin/phpstan analyse",
+        "test": "vendor/bin/pest",
+        "test-coverage": "vendor/bin/pest --coverage",
+        "format": "vendor/bin/php-cs-fixer fix --allow-risky=yes"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "phpstan/extension-installer": true
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ariaieboy\\FilamentJalali\\FilamentJalaliServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}

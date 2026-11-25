@@ -1,0 +1,41 @@
+<?php
+
+namespace App\Enums;
+
+use Filament\Support\Contracts\HasLabel;
+use Filament\Support\Contracts\HasColor;
+use Filament\Support\Contracts\HasIcon;
+
+enum RequestStatusEnum: string implements HasLabel, HasColor, HasIcon
+{
+    case PENDING = 'pending';
+    case APPROVED = 'approved';
+    case REJECTED = 'rejected';
+
+    public function getLabel(): ?string
+    {
+        return match ($this) {
+            self::PENDING => __('fields.pending'),
+            self::APPROVED => __('fields.approved'),
+            self::REJECTED => __('fields.rejected'),
+        };
+    }
+
+    public function getColor(): string|array|null
+    {
+        return match ($this) {
+            self::PENDING => 'info',
+            self::APPROVED => 'success',
+            self::REJECTED => 'danger',
+        };
+    }
+
+    public function getIcon(): ?string
+    {
+        return match ($this) {
+            self::PENDING => 'heroicon-m-clock',
+            self::APPROVED => 'heroicon-m-check-circle',
+            self::REJECTED => 'heroicon-m-x-circle',
+        };
+    }
+}

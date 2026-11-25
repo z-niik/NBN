@@ -1,0 +1,32 @@
+<?php
+
+namespace App\View\Components;
+
+use Closure;
+use Illuminate\Contracts\View\View;
+use Illuminate\View\Component;
+
+class PlateInput extends Component
+{
+
+    // protected string $view = 'components.plate-input';
+    protected string $view = 'filament.forms.components.plate-input';
+
+    /**
+     * Create a new component instance.
+     */
+    public function __construct()
+    {
+        //
+    }
+
+    /**
+     * Get the view / contents that represent the component.
+     */
+    public function render(): View|Closure|string
+    {
+        return view('components.plate-input');
+    }
+
+
+}
